@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "shuttlejs",
+	"version": "${version}",
+	"name": "ShuttleJS",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"upphorattexistera"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/shuttlejs/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.upphorattexistera.shuttlejs.ShuttleJS"
+		],
+		"client": [
+			"dev.upphorattexistera.shuttlejs.client.ShuttleJSClient"
+		]
+	},
+	"mixins": [
+		"shuttlejs.mixins.json",
+		{
+			"config": "shuttlejs.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
